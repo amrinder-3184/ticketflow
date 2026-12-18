@@ -141,7 +141,7 @@ Every one of these has a runnable demo — either a script in `loadtest/` or a b
 **Prerequisites:** Node.js 20+, Docker Desktop running.
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/ticketflow.git
+git clone https://github.com/amrinder-3184/ticketflow.git
 cd ticketflow
 npm install
 
